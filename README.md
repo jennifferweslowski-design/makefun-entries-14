@@ -1,7 +1,17 @@
-# Phone Dies at 1%
+# makefun-entries-14
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
-[![repo](https://img.shields.io/badge/github-makefun--entries--14-black)](https://github.com/jennifferweslowski-design/makefun-entries-14)
+[![make.fun](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/jennifferweslowski-design/makefun-entries-14/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard)
+[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/jennifferweslowski-design/makefun-entries-14/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 
-Writes one joke about a phone dying at 1% to /output/entry.txt.
-Run: `python3 main.py`.
+Fast Kruskal MST solver.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=9m1pnqst)</sub>
