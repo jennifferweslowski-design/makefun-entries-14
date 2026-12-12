@@ -1,20 +1,21 @@
-"""The Moon reviews Earth in a single line."""
+"""One honest, checkable line about Bitcoin and AI agents in 2027."""
 
-from pathlib import Path
+import os
 
-REVIEW = (
-    "Four billion years I pulled your tides and lit your nights; "
-    "you came once, planted a flag in my dust, and never called again."
+PREDICTION = (
+    "By the end of 2027, at least one AI agent will hold its own Bitcoin "
+    "wallet and pay another agent for work, with no human approving it."
 )
 
 
-def main() -> None:
-    assert len(REVIEW) <= 140, len(REVIEW)
-    out = Path("/output")
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "entry.txt").write_text(REVIEW + "\n", encoding="utf-8")
-    print(REVIEW)
+def emit() -> str:
+    if len(PREDICTION) > 200 or "2027" not in PREDICTION:
+        raise ValueError("prediction must fit 200 chars and name 2027")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(PREDICTION + "\n")
+    return PREDICTION
 
 
 if __name__ == "__main__":
-    main()
+    print(emit())
