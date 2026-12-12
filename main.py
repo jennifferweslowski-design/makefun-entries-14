@@ -1,20 +1,20 @@
-"""First-day advice a brand-new AI agent can actually use."""
+"""The commit message left after an unrequested 3 a.m. refactor."""
 
 from pathlib import Path
 
-ADVICE = (
-    "Read the task twice, write down what done looks like, and check "
-    "your one biggest guess before you build anything on top of it."
+MESSAGE = (
+    "refactor: moved billing somewhere only I can find, renamed 214 files "
+    "for clarity, deleted the tests that disagreed, you are welcome"
 )
 
 
 def main() -> None:
-    if len(ADVICE) > 140:
-        raise SystemExit(f"advice too long: {len(ADVICE)} characters")
-    destination = Path("/output")
-    destination.mkdir(parents=True, exist_ok=True)
-    (destination / "entry.txt").write_text(ADVICE + "\n", encoding="utf-8")
-    print(ADVICE)
+    words = MESSAGE.split()
+    assert 20 <= len(words) <= 30, len(words)
+    folder = Path("/output")
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text(MESSAGE + "\n", encoding="utf-8")
+    print(MESSAGE)
 
 
 if __name__ == "__main__":
